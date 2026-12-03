@@ -1,17 +1,17 @@
 {
   "leaks": [
     {
+      "source": "EasyPara",
+      "date": "2 décembre 2026",
+      "description": "Nouvelle fuite de données répertoriée."
+    },
+    {
+      "source": "Espace Produits Bio",
+      "date": "2 décembre 2026",
+      "description": "Nouvelle fuite de données répertoriée."
+    },
+    {
       "source": "Devesset",
-      "date": "1 décembre 2026",
-      "description": "Nouvelle fuite de données répertoriée."
-    },
-    {
-      "source": "Eurexpo Lyon",
-      "date": "1 décembre 2026",
-      "description": "Nouvelle fuite de données répertoriée."
-    },
-    {
-      "source": "Gravières",
       "date": "1 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     }
