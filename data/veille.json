@@ -1,17 +1,17 @@
 {
   "leaks": [
     {
+      "source": "Avatacar",
+      "date": "6 décembre 2026",
+      "description": "Nouvelle fuite de données répertoriée."
+    },
+    {
       "source": "Coupon Network",
       "date": "4 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     },
     {
-      "source": "Plateforme de dématérialisation administrative en Gironde (restant à identifier)",
-      "date": "4 décembre 2026",
-      "description": "Nouvelle fuite de données répertoriée."
-    },
-    {
-      "source": "Infomaniak",
+      "source": "Gironde Numérique",
       "date": "4 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     }
