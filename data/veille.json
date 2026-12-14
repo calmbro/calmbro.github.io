@@ -1,6 +1,11 @@
 {
   "leaks": [
     {
+      "source": "Coopérative U",
+      "date": "13 décembre 2026",
+      "description": "Nouvelle fuite de données répertoriée."
+    },
+    {
       "source": "9gag",
       "date": "12 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
@@ -8,11 +13,6 @@
     {
       "source": "Direction Générale du Trésor",
       "date": "12 décembre 2026",
-      "description": "Nouvelle fuite de données répertoriée."
-    },
-    {
-      "source": "Biopath Laboratoires",
-      "date": "10 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     }
   ],
