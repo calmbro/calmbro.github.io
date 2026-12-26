@@ -1,18 +1,18 @@
 {
   "leaks": [
     {
-      "source": "Ankama Shop",
-      "date": "24 décembre 2026",
+      "source": "Banque Centrale du Luxembourg",
+      "date": "26 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     },
     {
-      "source": "Heymondo",
-      "date": "24 décembre 2026",
+      "source": "Hôtel Le Quartier Bercy Square",
+      "date": "26 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     },
     {
-      "source": "Commune de Versailles",
-      "date": "23 décembre 2026",
+      "source": "Hôtel Grand Tétras",
+      "date": "25 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     }
   ],
@@ -28,7 +28,7 @@
       "description": "Projet en tendance sur la plateforme."
     },
     {
-      "name": "🚀 Just Launched",
+      "name": "ð Just Launched",
       "category": "Open Source",
       "description": "Projet en tendance sur la plateforme."
     }
